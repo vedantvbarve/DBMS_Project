@@ -135,7 +135,7 @@ This project is released under the MIT License.
 
 ## Author
 
-*Developed by: Vedant Barve*  
+*Developed by: Vedant Barve, Ayaan Siddiqui, Manas Tripathi and Atharv Singhal*  
 Student
 
 ---
